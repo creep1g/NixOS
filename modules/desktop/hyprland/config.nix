@@ -15,7 +15,7 @@
       "$scripts" = "$HOME/Dotfiles/.config/hypr/scripts";
       "$mainMod" = "SUPER";
 
-      monitor = [
+      monitor = 
         "eDP-1, 1920x1200, 1920x2160,1"
         "DP-1, 5120x2160, 0x0, 1"
 	"HDMI-A-1, preferred, auto, 1, mirror, eDP-1"
@@ -31,11 +31,11 @@
         "3,monitor:eDP-1"
         "4,monitor:eDP-1"
         "5,monitor:eDP-1"
-        "6,monitor:DP-1, layout:master"
-        "7,monitor:DP-1, layout:master"
-        "8,monitor:DP-1, layout:master"
-        "9,monitor:DP-1, layout:master"
-        "10,monitor:DP-1, layout:master"
+        "6,monitor:DP-1"
+        "7,monitor:DP-1"
+        "8,monitor:DP-1"
+        "9,monitor:DP-1"
+        "10,monitor:DP-1"
       ];
 
       exec-once = [
