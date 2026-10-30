@@ -15,7 +15,7 @@
       "$scripts" = "$HOME/Dotfiles/.config/hypr/scripts";
       "$mainMod" = "SUPER";
 
-      monitor = 
+      monitor = [
         "eDP-1, 1920x1200, 1920x2160,1"
         "DP-1, 5120x2160, 0x0, 1"
 	"HDMI-A-1, preferred, auto, 1, mirror, eDP-1"
