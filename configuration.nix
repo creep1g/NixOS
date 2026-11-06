@@ -86,6 +86,8 @@
     enable = true;
     openFirewall = true; # opens port 5201
   };
+  services.davfs2.enable = true;
+
 
   # ── Packages ─────────────────────────────────────────────────────────
   # hyprland, xwayland and fish are installed by their programs.* modules above.
