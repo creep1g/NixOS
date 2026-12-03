@@ -96,6 +96,8 @@
     hyprcursor
     hyprpaper
     awww
+    hyprpolkitagent
+    xdg-desktop-portal-hyprland
     waybar
     sway
     wayland
