@@ -50,7 +50,12 @@
   services.xserver.enable = true;
   programs.hyprland.enable = true;
   programs.xwayland.enable = true;
-  xdg.portal.enable = true;
+  # The Hyprland screencast portal is added automatically by
+  # programs.hyprland.enable; add the GTK portal for file pickers etc.
+  xdg.portal = {
+    enable = true;
+    extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
+  };
   services.libinput.enable = true;
   services.spice-vdagentd.enable = true;
 
@@ -99,7 +104,7 @@
     wayland
     wlroots
     xdg-desktop-portal
-    xdg-desktop-portal-wlr
+    hyprpolkitagent # polkit auth agent (GUI privilege prompts)
     swaylock-effects
     swaylock-fancy
     mako

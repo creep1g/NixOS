@@ -44,7 +44,7 @@
         "$scripts/initWaybar"
         "$scripts/xdgdesktop"
         "$scripts/gtkthemes"
-        "/usr/lib/polkit-kde-authentication-agent-1"
+        "systemctl --user start hyprpolkitagent"
         "libinput-gestures"
         "conky"
       ];
