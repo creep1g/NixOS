@@ -161,6 +161,11 @@
       hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
       ---------------------------------------------------------------- window rules
+      -- Hyprland 0.57 honours maximize requests by default, which makes apps
+      -- like kitty open maximized over everything. Ignore them globally (this
+      -- is the rule the 0.57 example config ships).
+      hl.window_rule({ name = "suppress-maximize", match = { class = ".*" }, suppress_event = "maximize" })
+
       hl.window_rule({ name = "code-ws2",      match = { class = "^(code)$" }, workspace = "2" })
       hl.window_rule({ name = "jxplorer-mon",  match = { class = "^com-ca-directory-jxplorer-JXplorer$" }, monitor = "0" })
       hl.window_rule({ name = "jxplorer-move", match = { class = "^com-ca-directory-jxplorer-JXplorer$" }, move = "100 100" })
