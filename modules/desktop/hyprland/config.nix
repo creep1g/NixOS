@@ -60,7 +60,7 @@
               blur = { enabled = false, size = 10, passes = 3, ignore_opacity = true, new_optimizations = true },
           },
           animations = { enabled = true },
-          dwindle = { pseudotile = true, preserve_split = true },
+          dwindle = { preserve_split = true },
           master = {
               orientation = "center",
               slave_count_for_center_master = 0,
@@ -72,7 +72,7 @@
               kb_layout = "custom",
               kb_variant = "dvorak",
               follow_mouse = 1,
-              sensitivity = 5,
+              sensitivity = 0,
               touchpad = { natural_scroll = true },
           },
           cursor = { no_hardware_cursors = true },
@@ -91,7 +91,7 @@
       --------------------------------------------------------------------- devices
       hl.device({ name = "ven_0488:00-0488:104a-touchpad", sensitivity = 0 })
       hl.device({ name = "elecom-trackball-mouse-huge-trackball-1", sensitivity = 0, scroll_method = "on_button_down", scroll_button = 279 })
-      hl.device({ name = "kensington-eagle-trackball-mouse", sensitivity = 5, scroll_method = "on_button_down", scroll_button = 100, natural_scroll = true })
+      hl.device({ name = "kensington-eagle-trackball-mouse", sensitivity = 0, scroll_method = "on_button_down", scroll_button = 100, natural_scroll = true })
 
       ------------------------------------------------------------- workspace rules
       hl.workspace_rule({ workspace = "1", monitor = "eDP-1" })
@@ -185,7 +185,7 @@
           no_focus = true,
           no_blur = true,
           no_shadow = true,
-          no_border = true,
+          border_size = 0,
           rounding = 0,
       })
     '';
