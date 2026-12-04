@@ -99,11 +99,11 @@
       hl.workspace_rule({ workspace = "3", monitor = "eDP-1" })
       hl.workspace_rule({ workspace = "4", monitor = "eDP-1" })
       hl.workspace_rule({ workspace = "5", monitor = "eDP-1" })
-      hl.workspace_rule({ workspace = "6",  monitor = "DP-1", layout = "master" })
-      hl.workspace_rule({ workspace = "7",  monitor = "DP-1", layout = "master" })
-      hl.workspace_rule({ workspace = "8",  monitor = "DP-1", layout = "master" })
-      hl.workspace_rule({ workspace = "9",  monitor = "DP-1", layout = "master" })
-      hl.workspace_rule({ workspace = "10", monitor = "DP-1", layout = "master" })
+      hl.workspace_rule({ workspace = "6",  monitor = "DP-1" })
+      hl.workspace_rule({ workspace = "7",  monitor = "DP-1" })
+      hl.workspace_rule({ workspace = "8",  monitor = "DP-1" })
+      hl.workspace_rule({ workspace = "9",  monitor = "DP-1" })
+      hl.workspace_rule({ workspace = "10", monitor = "DP-1" })
 
       --------------------------------------------------------------------- autostart
       hl.on("hyprland.start", function()
@@ -179,20 +179,8 @@
       hl.window_rule({ name = "flameshot-mv",  match = { title = "^(flameshot)$" }, move = "0 0" })
       hl.window_rule({ name = "ads-op",        match = { class = "^(Apache Directory Studio)$", xwayland = true }, opacity = 1.0 })
 
-      -- conky desktop widget: pinned to the bottom-left of DP-1 when connected
-      hl.window_rule({
-          name = "conky",
-          match = { class = "^(conky)$" },
-          float = true,
-          monitor = "DP-1",
-          move = "20 100%-380",
-          pin = true,
-          no_focus = true,
-          no_blur = true,
-          no_shadow = true,
-          border_size = 0,
-          rounding = 0,
-      })
+      -- conky is a wlr-layer-shell background surface (see ./conky.nix), so it
+      -- places itself and needs no window rules.
     '';
   };
 }

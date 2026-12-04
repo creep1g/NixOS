@@ -91,6 +91,8 @@
     enable = true;
     openFirewall = true; # opens port 5201
   };
+  services.davfs2.enable = true;
+
 
   # ── Packages ─────────────────────────────────────────────────────────
   # hyprland, xwayland and fish are installed by their programs.* modules above.
@@ -99,12 +101,13 @@
     hyprcursor
     hyprpaper
     awww
+    hyprpolkitagent # polkit auth agent (GUI privilege prompts)
+    xdg-desktop-portal-hyprland
     waybar
     sway
     wayland
     wlroots
     xdg-desktop-portal
-    hyprpolkitagent # polkit auth agent (GUI privilege prompts)
     swaylock-effects
     swaylock-fancy
     mako
